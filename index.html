@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Your Perfect Room | Rentify</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar"><a class="logo" href="index.html">Rentify<span>.</span></a>
+            <ul class="nav-links">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a class="" href="find-rooms.html">Find Rooms</a></li>
+                <li><a class="" href="compare.html">Compare</a></li>
+                <li><a class="" href="roommate.html">Roommates</a></li>
+                <li><a class="" href="owner-dashboard.html">List Your Room</a></li>
+            </ul>
+            <div class="nav-actions"><a class="btn btn-outline btn-small" href="login.html">Login</a><a
+                    class="btn btn-small" href="register.html">Join Now</a></div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-inner">
+            <div class="eyebrow">A SMARTER WAY TO FIND A ROOM</div>
+            <h1>Find a room that <span>feels like home.</span></h1>
+            <p>Discover sample room listings, understand the real monthly cost and find a space that fits your budget
+                and lifestyle.</p><a class="btn" href="find-rooms.html">Explore Rooms&nbsp; →</a>
+        </div>
+    </section>
+    <div class="container search-wrap">
+        <div class="search-panel">
+            <div class="field"><label for="location">Preferred location</label><input id="location"
+                    placeholder="e.g. Kathmandu"></div>
+            <div class="field"><label for="budget">Maximum rent (Rs.)</label><input id="budget" type="number"
+                    placeholder="e.g. 10000"></div>
+            <div class="field"><label for="roomType">Room type</label><select id="roomType">
+                    <option value="">Any type</option>
+                    <option>Single</option>
+                    <option>Shared</option>
+                    <option>Studio</option>
+                    <option>Flat</option>
+                </select></div><button class="btn" id="searchBtn">Search Rooms</button>
+        </div>
+        <p class="message" id="searchMessage"></p>
+    </div>
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <div class="eyebrow">EXPLORE ACCOMMODATION</div>
+                <h2>Rooms worth exploring</h2>
+                <p>These are example listings created for the RoomSathi project demonstration.</p>
+            </div>
+            <div class="room-grid" id="roomGrid"></div>
+            <div style="text-align:center;margin-top:30px"><a class="btn btn-outline" href="find-rooms.html">View all
+                    sample rooms</a></div>
+        </div>
+    </section>
+    <section class="section" style="background:#eef4ef">
+        <div class="container">
+            <div class="section-head">
+                <div class="eyebrow">WHY RENTIFY</div>
+                <h2>Make a more informed choice</h2>
+                <p>Useful tools to make room searching simpler and clearer.</p>
+            </div>
+            <div class="benefit-grid">
+                <div class="benefit">
+                    <div class="symbol">⌕</div>
+                    <h3>Smart Room Search</h3>
+                    <p>Filter sample rooms by location, budget and room type.</p>
+                </div>
+                <div class="benefit">
+                    <div class="symbol">₹</div>
+                    <h3>Hidden Cost Checker</h3>
+                    <p>See rent plus estimated water, internet and electricity costs.</p>
+                </div>
+                <div class="benefit">
+                    <div class="symbol">⇄</div>
+                    <h3>Room Comparison</h3>
+                    <p>Compare multiple options before choosing a room.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section">
+        <div class="container cta">
+            <div>
+                <h2>Have a room to rent?</h2>
+                <p>Add and manage sample room listings in the owner dashboard.</p>
+            </div><a class="btn" href="owner-dashboard.html" style="background:#e8a44a;color:#173b2d">List Your Room</a>
+        </div>
+    </section>
+    <div id="footer-container"></div>
+    <script src="js/script.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+
+</html>

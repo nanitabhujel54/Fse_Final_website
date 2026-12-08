@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Dashboard | Rentify</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar"><a class="logo" href="index.html">Rentify<span>.</span></a>
+            <ul class="nav-links">
+                <li><a class="" href="index.html">Home</a></li>
+                <li><a class="" href="find-rooms.html">Find Rooms</a></li>
+                <li><a class="" href="compare.html">Compare</a></li>
+                <li><a class="" href="roommate.html">Roommates</a></li>
+                <li><a class="active" href="owner-dashboard.html">List Your Room</a></li>
+            </ul>
+            <div class="nav-actions"><a class="btn btn-outline btn-small" href="login.html">Login</a><a
+                    class="btn btn-small" href="register.html">Join Now</a></div>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="eyebrow">ROOM OWNER SPACE</div>
+            <h1>Manage your room listings</h1>
+            <p>Add sample rooms and manage listings stored in your current browser.</p>
+        </div>
+    </section>
+    <section class="content">
+        <div class="container dashboard-layout">
+            <aside class="side-menu">
+                <h3 style="color:white">Owner menu</h3><a href="#add-room">＋ Add a room</a><a href="#my-listings">My
+                    listings</a><a href="index.html">View website</a>
+            </aside>
+            <div class="dashboard-main">
+                <div class="stats">
+                    <div class="stat"><span class="muted">Your listings</span><strong id="ownerCount">0</strong></div>
+                    <div class="stat"><span class="muted">Platform</span><strong>Demo</strong></div>
+                    <div class="stat"><span class="muted">Storage</span><strong>Local</strong></div>
+                </div>
+                <form class="form-card form-stack" id="ownerForm">
+                    <h2 id="add-room">Add a room listing</h2>
+                    <div class="field"><label>Room title</label><input id="ownerTitle" required
+                            placeholder="e.g. Sunny single room"></div>
+                    <div class="field"><label>Location</label><input id="ownerLocation" required
+                            placeholder="e.g. Kirtipur, Kathmandu"></div>
+                    <div class="field"><label>Room type</label><select id="ownerType">
+                            <option>Single</option>
+                            <option>Shared</option>
+                            <option>Studio</option>
+                            <option>Flat</option>
+                        </select></div>
+                    <div class="field"><label>Monthly rent (Rs.)</label><input id="ownerRent" type="number" min="1"
+                            required></div>
+                    <div class="field"><label>Water charge (Rs.)</label><input id="ownerWater" type="number" min="0"
+                            value="0"></div>
+                    <div class="field"><label>Internet charge (Rs.)</label><input id="ownerInternet" type="number"
+                            min="0" value="0"></div><button class="btn">Add sample listing</button>
+                    <p id="ownerMessage" class="message"></p>
+                </form>
+                <div id="my-listings" class="dashboard-card">
+                    <h2>My listings</h2>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Room</th>
+                                    <th>Location</th>
+                                    <th>Rent</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="ownerTable"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="footer-container"></div>
+    <script src="js/script.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+
+</html>

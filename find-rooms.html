@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Rooms | Rentify</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar"><a class="logo" href="index.html">Rentify<span>.</span></a>
+            <ul class="nav-links">
+                <li><a class="" href="index.html">Home</a></li>
+                <li><a class="active" href="find-rooms.html">Find Rooms</a></li>
+                <li><a class="" href="compare.html">Compare</a></li>
+                <li><a class="" href="roommate.html">Roommates</a></li>
+                <li><a class="" href="owner-dashboard.html">List Your Room</a></li>
+            </ul>
+            <div class="nav-actions"><a class="btn btn-outline btn-small" href="login.html">Login</a><a
+                    class="btn btn-small" href="register.html">Join Now</a></div>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="eyebrow">DISCOVER YOUR SPACE</div>
+            <h1>Find available rooms</h1>
+            <p>Search the sample listings using your preferred location, budget and room type.</p>
+        </div>
+    </section>
+    <section class="content">
+        <div class="container">
+            <form class="filters" id="findForm">
+                <div class="field"><label>Location</label><input id="findLocation" placeholder="e.g. Lalitpur"></div>
+                <div class="field"><label>Maximum rent (Rs.)</label><input id="maxRent" type="number"
+                        placeholder="Any budget"></div>
+                <div class="field"><label>Room type</label><select id="findType">
+                        <option value="">All types</option>
+                        <option>Single</option>
+                        <option>Shared</option>
+                        <option>Studio</option>
+                        <option>Flat</option>
+                    </select></div><button class="btn">Apply filters</button>
+            </form>
+            <p id="findMessage" class="message"></p>
+            <div class="room-grid" id="findResults"></div>
+            <h2 class="mt">Saved rooms</h2>
+            <p>Rooms saved using the heart button are stored in this browser.</p>
+            <div class="room-grid" id="savedList"></div>
+        </div>
+    </section>
+    <div id="footer-container"></div>
+    <script src="js/script.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+
+</html>

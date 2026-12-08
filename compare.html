@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Rooms | Rentify</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar"><a class="logo" href="index.html">Rentify<span>.</span></a>
+            <ul class="nav-links">
+                <li><a class="" href="index.html">Home</a></li>
+                <li><a class="" href="find-rooms.html">Find Rooms</a></li>
+                <li><a class="active" href="compare.html">Compare</a></li>
+                <li><a class="" href="roommate.html">Roommates</a></li>
+                <li><a class="" href="owner-dashboard.html">List Your Room</a></li>
+            </ul>
+            <div class="nav-actions"><a class="btn btn-outline btn-small" href="login.html">Login</a><a
+                    class="btn btn-small" href="register.html">Join Now</a></div>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="eyebrow">CHOOSE WITH CONFIDENCE</div>
+            <h1>Compare rooms</h1>
+            <p>Select two or three sample rooms to compare their rent and estimated extra costs.</p>
+        </div>
+    </section>
+    <section class="content">
+        <div class="container">
+            <div class="room-grid" id="compareChoices"></div>
+            <div class="mt"><button class="btn" id="compareBtn">Compare selected rooms</button></div>
+            <div id="comparisonArea" class="mt">
+                <div class="empty">Choose at least two rooms above to see a comparison.</div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => { const el = document.getElementById('compareChoices'); const rooms = [{ id: 1, title: 'Bright Single Room', location: 'Kirtipur', rent: 8000 }, { id: 2, title: 'Shared Student Room', location: 'Pulchowk', rent: 6000 }, { id: 3, title: 'Modern Studio Room', location: 'Baneshwor', rent: 12000 }, { id: 5, title: 'Affordable Single Room', location: 'Koteshwor', rent: 7000 }]; el.innerHTML = rooms.map(r => `<label class="benefit" style="cursor:pointer"><input class="compare-check" type="checkbox" value="${r.id}"> <b>${r.title}</b><p>${r.location} · Rs. ${r.rent.toLocaleString('en-IN')}/month</p></label>`).join('') });
+    </script>
+    <div id="footer-container"></div>
+    <script src="js/script.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+
+</html>

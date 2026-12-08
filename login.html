@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Rentify</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar"><a class="logo" href="index.html">Rentify<span>.</span></a>
+            <ul class="nav-links">
+                <li><a class="" href="index.html">Home</a></li>
+                <li><a class="" href="find-rooms.html">Find Rooms</a></li>
+                <li><a class="" href="compare.html">Compare</a></li>
+                <li><a class="" href="roommate.html">Roommates</a></li>
+                <li><a class="" href="owner-dashboard.html">List Your Room</a></li>
+            </ul>
+            <div class="nav-actions"><a class="btn btn-outline btn-small" href="login.html">Login</a><a
+                    class="btn btn-small" href="register.html">Join Now</a></div>
+        </nav>
+    </header>
+
+    <section class="content">
+        <div class="container">
+            <form class="form-card form-stack" id="loginForm">
+                <div class="eyebrow" style="text-align:center">WELCOME BACK</div>
+                <h2>Login to Rentify</h2>
+                <p>Use this demo form to explore the frontend prototype.</p>
+                <div class="field"><label>Email address</label><input id="loginEmail" type="email" required
+                        placeholder="you@example.com"></div>
+                <div class="field"><label>Demo role</label><select id="loginRole">
+                        <option>Room Seeker</option>
+                        <option>Room Owner</option>
+                    </select></div><button class="btn">Demo Login</button>
+                <div id="accountMessage" class="message"></div>
+                <div class="form-note">New to Rentify? <a href="register.html"
+                        style="color:var(--green);font-weight:700">Create an account</a></div>
+                <p class="form-note">Demo only: this does not provide secure authentication.</p>
+            </form>
+        </div>
+    </section>
+    <div id="footer-container"></div>
+    <script src="js/script.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+
+</html>
